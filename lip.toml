@@ -6,6 +6,7 @@ version = "1.0.0"
 name = "InvMove"
 description = "Keep walking, sprinting and jumping while your inventory or a container is open, like Java's InvMove"
 tags = ["client", "qol", "movement"]
+logo = "https://raw.githubusercontent.com/rossfork7-glitch/invmove-bedrock/main/assets/logo.png"
 
 # Client only: there's nothing for a server to do.
 
