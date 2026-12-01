@@ -1,0 +1,24 @@
+format = 4
+id = "github.com/rossfork7-glitch/invmove-bedrock"
+version = "1.0.0"
+
+[info]
+name = "InvMove"
+description = "Keep walking, sprinting and jumping while your inventory or a container is open, like Java's InvMove"
+tags = ["client", "qol", "movement"]
+
+# Client only: there's nothing for a server to do.
+
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+
+[variants."".deps]
+# The bare id, not "#client": lip.toml releases of LeviLamina have no "client" variant.
+# Built and tested against LeviLamina 26.60.10 (Minecraft 1.26.60.05).
+"github.com/LiteLDev/LeviLamina" = ">=26.60.10 <26.61.0"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/invmove-bedrock-client-windows-x64.zip"]
+place = [{ src = "InvMove/", dest = "mods/InvMove/" }]
