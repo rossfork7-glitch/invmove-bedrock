@@ -10,7 +10,7 @@ option("target_type")
 option_end()
 
 -- Pinned to the LeviLamina release that targets Minecraft Bedrock client 26.60.x.
-add_requires("levilamina 26.60.10", {configs = {target_type = "client"}})
+add_requires("levilamina 26.60.13", {configs = {target_type = "client"}})
 
 add_requires("levibuildscript")
 
@@ -20,7 +20,7 @@ end
 
 target("InvMove")
     add_rules("@levibuildscript/linkrule")
-    add_rules("@levibuildscript/modpacker", {modVersion = "1.0.0"})
+    add_rules("@levibuildscript/modpacker", {modVersion = "1.0.1"})
     add_defines("NOMINMAX", "UNICODE", "_HAS_CXX23=1")
     set_exceptions("none") -- To avoid conflicts with /EHa.
     add_cxflags("/EHa", "/utf-8", "/W4", "/w44265", "/w44289", "/w44296", "/w45263", "/w44738", "/w45204")

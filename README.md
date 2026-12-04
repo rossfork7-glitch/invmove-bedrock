@@ -2,7 +2,7 @@
 
 A [LeviLamina](https://github.com/LiteLDev/LeviLamina) client mod for Minecraft Bedrock on Windows. It works like the Java InvMove mod: you can keep walking, sprinting and jumping while your inventory or a container (chest, furnace, crafting table, ...) is open.
 
-Built for **LeviLamina 26.60.10**, which targets the **Minecraft 1.26.60.x** Windows client.
+Built for **LeviLamina 26.60.13**, which targets the **Minecraft 1.26.60.x** Windows client.
 
 ## What it does
 
@@ -18,7 +18,7 @@ It works through the game's own movement input and tells the server the same key
 
 ## Install
 
-With LeviLauncher, find **InvMove** in the mod list and install it into an instance that has LeviLamina 26.60.10 or later (26.60.x).
+With LeviLauncher, find **InvMove** in the mod list and install it into an instance that has LeviLamina 26.60.13 or later (26.60.x).
 
 With lip:
 
